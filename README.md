@@ -2,6 +2,8 @@
 
 Heladería ficticia. Armas tu helado como un edificio (base, hasta tres sabores y toppings) y lo pides por WhatsApp. ES/EN y panel del dueño en `/panel/`.
 
+**Ver en línea:** https://tres-pisos-demo.netlify.app
+
 ```bash
 npm install
 npm run dev

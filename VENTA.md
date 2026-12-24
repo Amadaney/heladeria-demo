@@ -36,6 +36,4 @@ Entrega: 7 a 10 días hábiles desde que envía sabores, precios y horario. 50 %
 - La bola es la misma foto para todos los sabores. Si quiere fotos de sus helados, se cotiza aparte.
 
 ## Mensaje para WhatsApp
-> Hola, [nombre]. Soy Linda, desarrolladora web. Vi sus helados en [Instagram/WhatsApp]. Hice una web donde el cliente arma su helado piso por piso, ve el precio y le envía el pedido listo por WhatsApp. Usted apaga desde su celular los sabores que se acabaron. ¿Le muestro un ejemplo?
-
-El enlace se agrega cuando la demo esté publicada.
+> Hola, [nombre]. Soy Linda, desarrolladora web. Vi sus helados en [Instagram/WhatsApp]. Hice una web donde el cliente arma su helado piso por piso, ve el precio y le envía el pedido listo por WhatsApp. Usted apaga desde su celular los sabores que se acabaron. Aquí puede probar un ejemplo: https://tres-pisos-demo.netlify.app
