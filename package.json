@@ -1,0 +1,29 @@
+{
+  "name": "heladeria-demo",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tres Pisos: heladería ficticia donde armas tu helado piso por piso (Astro).",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "astro": "astro",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fontsource-variable/albert-sans": "^5.3.1",
+    "@fontsource/shrikhand": "^5.3.1",
+    "@supabase/supabase-js": "^2.120.1",
+    "astro": "^7.5.1",
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@electric-sql/pglite": "^0.6.3",
+    "@types/node": "^26.6.12",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}
