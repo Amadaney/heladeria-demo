@@ -16,6 +16,6 @@ Pruebas: `npm test`, `npm run check`, `npm run build`.
 - Fotos de Unsplash, con sus créditos en `/creditos/`.
 
 ## Documentos
-- [Diseño](DESIGN.md) · [Cómo venderla](VENTA.md) · [Guía del dueño](docs/GUIA-DEL-DUENO.md) · [Instalar para un cliente](docs/INSTALAR-CLIENTE.md) · [Capturas](docs/screenshots/)
+- [Diseño](DESIGN.md) · [Guía del dueño](docs/GUIA-DEL-DUENO.md) · [Instalar para un cliente](docs/INSTALAR-CLIENTE.md) · [Capturas](docs/screenshots/)
 
 ![Portada](docs/screenshots/portada-1440.webp)
