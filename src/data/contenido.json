@@ -1,0 +1,497 @@
+{
+  "business": {
+    "name": "Tres Pisos",
+    "whatsapp": "593000000000",
+    "address": {
+      "es": "Centro, Portoviejo",
+      "en": "Downtown, Portoviejo"
+    },
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Centro+Portoviejo",
+    "email": "hola@trespisos.example",
+    "instagram": "",
+    "delivery": {
+      "es": "A domicilio en Portoviejo, en vaso y con hielo seco",
+      "en": "Delivery in Portoviejo, in a cup with dry ice"
+    },
+    "timezone": "America/Guayaquil"
+  },
+  "notice": {
+    "on": false,
+    "text": {
+      "es": "El 24 de diciembre atendemos hasta las 17:00.",
+      "en": "On December 24 we close at 17:00."
+    }
+  },
+  "hero": {
+    "title": {
+      "es": "Arma tu helado piso por piso",
+      "en": "Build your ice cream floor by floor"
+    },
+    "lead": {
+      "es": "Heladería en el centro de Portoviejo. De uno a tres pisos, desde $1.75.",
+      "en": "Ice cream shop in downtown Portoviejo. One to three floors, from $1.75."
+    }
+  },
+  "story": {
+    "title": {
+      "es": "La fruta viene de aquí cerca",
+      "en": "The fruit comes from nearby"
+    },
+    "text": {
+      "es": "Maracuyá, guanábana y pitahaya de Manabí, compradas en el mercado y despulpadas el mismo día. El café es de Jipijapa y el manjar, de Rocafuerte.\nLos de agua llevan fruta, agua y azúcar. Los de crema llevan leche y no llevan colorante: por eso la guanábana es blanca y el coco también.",
+      "en": "Passion fruit, soursop and dragon fruit from Manabí, bought at the market and pulped the same day. The coffee is from Jipijapa and the dulce de leche from Rocafuerte.\nSorbets are fruit, water and sugar. The creamy ones have milk and no colouring, which is why soursop is white, and so is coconut."
+    }
+  },
+  "floors": [
+    1.75,
+    2.9,
+    3.9
+  ],
+  "flavors": [
+    {
+      "id": "mora",
+      "name": {
+        "es": "Mora",
+        "en": "Blackberry"
+      },
+      "description": {
+        "es": "Ácida, con la fruta colada para que no haya pepitas.",
+        "en": "Sharp, strained so there are no pips."
+      },
+      "color": "#a3244f",
+      "kind": "agua",
+      "bits": "nada",
+      "available": true
+    },
+    {
+      "id": "maracuya",
+      "name": {
+        "es": "Maracuyá",
+        "en": "Passion fruit"
+      },
+      "description": {
+        "es": "Con sus semillas. Despierta a cualquiera.",
+        "en": "Seeds left in. It wakes anyone up."
+      },
+      "color": "#f6b422",
+      "kind": "agua",
+      "bits": "semillas",
+      "available": true
+    },
+    {
+      "id": "guanabana",
+      "name": {
+        "es": "Guanábana",
+        "en": "Soursop"
+      },
+      "description": {
+        "es": "Suave y perfumada, como la de la casa de tu abuela.",
+        "en": "Soft and fragrant, like at your grandmother’s."
+      },
+      "color": "#f7f2e6",
+      "kind": "crema",
+      "bits": "nada",
+      "available": true
+    },
+    {
+      "id": "pitahaya",
+      "name": {
+        "es": "Pitahaya",
+        "en": "Dragon fruit"
+      },
+      "description": {
+        "es": "Fucsia sin ayuda de nadie. Dulce y ligera.",
+        "en": "Pink all by itself. Sweet and light."
+      },
+      "color": "#d92b78",
+      "kind": "agua",
+      "bits": "semillas",
+      "available": true
+    },
+    {
+      "id": "naranjilla",
+      "name": {
+        "es": "Naranjilla",
+        "en": "Naranjilla"
+      },
+      "description": {
+        "es": "Entre limón y piña. La que quita la sed.",
+        "en": "Between lime and pineapple. The thirst killer."
+      },
+      "color": "#9dbb3c",
+      "kind": "agua",
+      "bits": "nada",
+      "available": true
+    },
+    {
+      "id": "coco",
+      "name": {
+        "es": "Coco",
+        "en": "Coconut"
+      },
+      "description": {
+        "es": "Coco rallado a mano y leche de coco.",
+        "en": "Hand-grated coconut and coconut milk."
+      },
+      "color": "#fbf8f0",
+      "kind": "crema",
+      "bits": "nada",
+      "available": true
+    },
+    {
+      "id": "chocolate",
+      "name": {
+        "es": "Chocolate",
+        "en": "Chocolate"
+      },
+      "description": {
+        "es": "Cacao manabita al 65 %, con trozos que crujen.",
+        "en": "65% cacao from Manabí, with chunks that crack."
+      },
+      "color": "#5d3422",
+      "kind": "crema",
+      "bits": "trozos",
+      "available": true
+    },
+    {
+      "id": "cafe",
+      "name": {
+        "es": "Café",
+        "en": "Coffee"
+      },
+      "description": {
+        "es": "De Jipijapa, pasado y frío antes de batir.",
+        "en": "From Jipijapa, brewed and chilled before churning."
+      },
+      "color": "#a06b45",
+      "kind": "crema",
+      "bits": "nada",
+      "available": true
+    },
+    {
+      "id": "mani",
+      "name": {
+        "es": "Maní",
+        "en": "Peanut"
+      },
+      "description": {
+        "es": "Maní tostado y molido en la mañana.",
+        "en": "Peanuts roasted and ground each morning."
+      },
+      "color": "#d8a765",
+      "kind": "crema",
+      "bits": "trozos",
+      "available": true
+    },
+    {
+      "id": "manjar",
+      "name": {
+        "es": "Manjar",
+        "en": "Dulce de leche"
+      },
+      "description": {
+        "es": "El de Rocafuerte, con una pizca de sal.",
+        "en": "From Rocafuerte, with a pinch of salt."
+      },
+      "color": "#c4803a",
+      "kind": "crema",
+      "bits": "nada",
+      "available": true
+    }
+  ],
+  "bases": [
+    {
+      "id": "cono",
+      "name": {
+        "es": "Cono de waffle",
+        "en": "Waffle cone"
+      },
+      "price": 0.5,
+      "image": {
+        "src": "/img/cono.webp",
+        "cutout": true
+      },
+      "available": true
+    },
+    {
+      "id": "galleta",
+      "name": {
+        "es": "Barquillo",
+        "en": "Cake cone"
+      },
+      "price": 0,
+      "image": {
+        "src": "/img/galleta.webp",
+        "cutout": true
+      },
+      "available": true
+    },
+    {
+      "id": "vaso",
+      "name": {
+        "es": "Vaso",
+        "en": "Cup"
+      },
+      "price": 0,
+      "image": {
+        "src": "/img/vaso.webp",
+        "cutout": true
+      },
+      "available": true
+    }
+  ],
+  "toppings": [
+    {
+      "id": "guinda",
+      "name": {
+        "es": "Guinda",
+        "en": "Cherry"
+      },
+      "price": 0.35,
+      "image": {
+        "src": "/img/guinda.webp",
+        "cutout": true
+      },
+      "available": true
+    },
+    {
+      "id": "mora",
+      "name": {
+        "es": "Mora fresca",
+        "en": "Fresh blackberry"
+      },
+      "price": 0.45,
+      "image": {
+        "src": "/img/mora.webp",
+        "cutout": true
+      },
+      "available": true
+    },
+    {
+      "id": "maracuya",
+      "name": {
+        "es": "Media maracuyá",
+        "en": "Half passion fruit"
+      },
+      "price": 0.5,
+      "image": {
+        "src": "/img/maracuya.webp",
+        "cutout": true
+      },
+      "available": true
+    },
+    {
+      "id": "chocolate",
+      "name": {
+        "es": "Tableta de cacao",
+        "en": "Cacao square"
+      },
+      "price": 0.6,
+      "image": {
+        "src": "/img/chocolate.webp",
+        "cutout": true
+      },
+      "available": true
+    },
+    {
+      "id": "coco",
+      "name": {
+        "es": "Bola de coco",
+        "en": "Coconut ball"
+      },
+      "price": 0.6,
+      "image": {
+        "src": "/img/coco.webp",
+        "cutout": true
+      },
+      "available": true
+    }
+  ],
+  "combos": [
+    {
+      "id": "la-costa",
+      "name": {
+        "es": "La Costa",
+        "en": "The Coast"
+      },
+      "base": "cono",
+      "flavors": [
+        "coco",
+        "maracuya",
+        "pitahaya"
+      ],
+      "toppings": [
+        "maracuya"
+      ]
+    },
+    {
+      "id": "el-jipijapa",
+      "name": {
+        "es": "El Jipijapa",
+        "en": "The Jipijapa"
+      },
+      "base": "galleta",
+      "flavors": [
+        "manjar",
+        "cafe"
+      ],
+      "toppings": [
+        "chocolate"
+      ]
+    },
+    {
+      "id": "la-abuela",
+      "name": {
+        "es": "La Abuela",
+        "en": "The Grandma"
+      },
+      "base": "vaso",
+      "flavors": [
+        "guanabana",
+        "mora",
+        "naranjilla"
+      ],
+      "toppings": [
+        "guinda"
+      ]
+    },
+    {
+      "id": "el-corto",
+      "name": {
+        "es": "El Corto",
+        "en": "The Short One"
+      },
+      "base": "cono",
+      "flavors": [
+        "chocolate"
+      ],
+      "toppings": [
+        "coco"
+      ]
+    }
+  ],
+  "promos": [
+    {
+      "id": "martes",
+      "name": {
+        "es": "Martes de tres pisos",
+        "en": "Three-floor Tuesday"
+      },
+      "text": {
+        "es": "Los helados de tres pisos bajan de precio todo el día.",
+        "en": "Three-floor ice creams cost less all day."
+      },
+      "percent": 25,
+      "floors": [
+        3
+      ],
+      "days": [
+        2
+      ],
+      "start": "2026-12-01",
+      "end": "2027-12-31",
+      "on": true
+    }
+  ],
+  "hours": [
+    {
+      "closed": false,
+      "open": "11:00",
+      "close": "21:00"
+    },
+    {
+      "closed": true,
+      "open": "11:00",
+      "close": "21:00"
+    },
+    {
+      "closed": false,
+      "open": "11:00",
+      "close": "21:00"
+    },
+    {
+      "closed": false,
+      "open": "11:00",
+      "close": "21:00"
+    },
+    {
+      "closed": false,
+      "open": "11:00",
+      "close": "21:00"
+    },
+    {
+      "closed": false,
+      "open": "11:00",
+      "close": "22:30"
+    },
+    {
+      "closed": false,
+      "open": "11:00",
+      "close": "22:30"
+    }
+  ],
+  "closures": [
+    {
+      "id": "navidad",
+      "date": "2026-12-25",
+      "reason": {
+        "es": "Navidad",
+        "en": "Christmas"
+      }
+    },
+    {
+      "id": "ano-nuevo",
+      "date": "2027-01-01",
+      "reason": {
+        "es": "Año Nuevo",
+        "en": "New Year’s Day"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "id": "derrite",
+      "q": {
+        "es": "¿No llega derretido?",
+        "en": "Won’t it arrive melted?"
+      },
+      "a": {
+        "es": "A domicilio va siempre en vaso, con hielo seco. El cono viaja aparte para que llegue crujiente.",
+        "en": "Delivery always goes in a cup with dry ice. The cone travels separately so it stays crisp."
+      }
+    },
+    {
+      "id": "alergias",
+      "q": {
+        "es": "Tengo alergia, ¿qué puedo pedir?",
+        "en": "I have an allergy. What can I order?"
+      },
+      "a": {
+        "es": "Los de agua no llevan leche. En la misma cocina usamos maní, leche y trigo, así que escríbenos antes si tu alergia es fuerte.",
+        "en": "Sorbets have no milk. We use peanuts, milk and wheat in the same kitchen, so write to us first if your allergy is serious."
+      }
+    },
+    {
+      "id": "pago",
+      "q": {
+        "es": "¿Cómo pago?",
+        "en": "How do I pay?"
+      },
+      "a": {
+        "es": "En efectivo al retirar, o por transferencia cuando confirmamos por WhatsApp.",
+        "en": "In cash at pick-up, or by bank transfer once we confirm on WhatsApp."
+      }
+    },
+    {
+      "id": "fiestas",
+      "q": {
+        "es": "¿Hacen helado para fiestas?",
+        "en": "Do you cater parties?"
+      },
+      "a": {
+        "es": "Sí, desde 30 personas y con tres días de aviso. Escríbenos la fecha y el lugar.",
+        "en": "Yes, from 30 people with three days’ notice. Send us the date and place."
+      }
+    }
+  ]
+}
