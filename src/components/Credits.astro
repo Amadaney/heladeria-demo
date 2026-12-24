@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import type { Lang } from '../i18n/ui';
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const es = lang === 'es';
+const photos = [
+  [es ? 'La bola de helado' : 'The scoop', 'Jon Tyson', 'KpnxgfCLBmE'],
+  [es ? 'Cono de waffle' : 'Waffle cone', 'Mae Mu', 'Rz5o0osnN6Q'],
+  [es ? 'Vaso' : 'Cup', 'Haberdoedas', '3VV3mEpllMk'],
+  [es ? 'Barquillo' : 'Cake cone', 'Orissa Humes', '_gN4PnJ3ygg'],
+  [es ? 'Guinda' : 'Cherry', 'Bermix Studio', 'ZMxHvB9J7YU'],
+  [es ? 'Mora' : 'Blackberry', 'Andrea Hajdu', 'mlbjZzxg3_g'],
+  [es ? 'Bola de coco' : 'Coconut ball', 'Bermix Studio', '6t26ekmMGT0'],
+  [es ? 'Media maracuyá' : 'Half passion fruit', 'Michael Kucharski', 'dVBxFStU7kQ'],
+  [es ? 'Tableta de cacao' : 'Cacao square', 'Mockup Graphics', '4YR3nRL_uIo'],
+  [es ? 'Maracuyá de cerca' : 'Passion fruit close-up', 'Glen Carrie', '3DOybxD2hMo'],
+  [es ? 'Quiosco de helados' : 'Ice cream kiosk', 'Nicolas Görmer', 'W5PKn-iROF8'],
+];
+---
+
+<Base lang={lang} title={es ? 'Créditos de las fotos · Tres Pisos' : 'Photo credits · Tres Pisos'} description={es ? 'Origen de las fotos de esta demo.' : 'Where the photos in this demo come from.'} altHref={es ? '/en/credits/' : '/creditos/'} siteName="Tres Pisos">
+  <main class="wrap credits">
+    <h1>{es ? 'Créditos de las fotos' : 'Photo credits'}</h1>
+    <p>{es ? 'Fotos con licencia Unsplash. Las recortamos. Todos los sabores usan la misma bola, teñida, y en el quiosco borramos su letrero. Quienes hicieron las fotos no tienen relación con esta demo.' : 'Photos under the Unsplash licence. We cut them out. Every flavour uses the same scoop, tinted, and we removed the kiosk’s sign. The photographers have no link to this demo.'}</p>
+    <ul>{photos.map(([what, who, id]) => <li><b>{what}</b> <a href={`https://unsplash.com/photos/${id}`} target="_blank" rel="noopener noreferrer">{who}, Unsplash</a></li>)}</ul>
+    <p>{es ? 'Letras: Shrikhand y Albert Sans, con licencia SIL Open Font.' : 'Typefaces: Shrikhand and Albert Sans, under the SIL Open Font licence.'} <a href="https://unsplash.com/license" target="_blank" rel="noopener noreferrer">{es ? 'Licencia de las fotos' : 'Photo licence'}</a></p>
+    <p><a class="btn" href={es ? '/' : '/en/'}>{es ? 'Volver a la heladería' : 'Back to the shop'}</a></p>
+  </main>
+</Base>
