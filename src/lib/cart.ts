@@ -66,7 +66,7 @@ export const waUrl = (whatsapp: string, text: string) =>
   `https://wa.me/${isFake(whatsapp) ? '' : whatsapp}?text=${encodeURIComponent(text)}`;
 
 /** Escrito piso por piso, para que quien sirve lo arme sin preguntar. */
-export function orderText(list: Line[], content: Content, lang: Lang, d: { name: string; home: boolean; note: string }) {
+export function orderText(list: Line[], content: Content, lang: Lang, d: { name: string; home: boolean; address: string; note: string }) {
   const t = ui[lang];
   return [
     t.hello.replace('{name}', () => content.business.name), '',
@@ -78,6 +78,7 @@ export function orderText(list: Line[], content: Content, lang: Lang, d: { name:
     `${t.total}: ${money(sum(list, 'total'))}`,
     `${t.msgName}: ${d.name}`,
     `${t.delivery}: ${d.home ? t.home : t.pickup}`,
+    ...(d.home && d.address ? [`${t.msgAddress}: ${d.address}`] : []),
     ...(d.note ? [`${t.note.replace(/ \(.*/, '')}: ${d.note}`] : []),
   ].join('\n');
 }

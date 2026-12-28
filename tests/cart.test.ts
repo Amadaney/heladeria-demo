@@ -24,7 +24,9 @@ describe('el pedido', () => {
     const c = base();
     const list = lines({ [keyOf(cone)]: 2 }, c, 'es', monday);
     expect(sum(list, 'total')).toBe(750); // 2 × (2.90 + 0.50 + 0.35)
-    const text = orderText(list, c, 'es', { name: 'Ana & José', home: true, note: 'Voy a las 5' });
+    const text = orderText(list, c, 'es', { name: 'Ana & José', home: true, address: 'Calle 5 & Loja', note: 'Voy a las 5' });
+    expect(text).toContain('Dirección: Calle 5 & Loja');
+    expect(orderText(list, c, 'es', { name: 'Ana & José', home: false, address: 'Calle 5 & Loja', note: 'Voy a las 5' })).not.toContain('Calle 5');
     expect(text).toContain('2 × 2 pisos en cono de waffle: $7.50\n   Azotea: Guinda\n   Piso 2: Mora\n   Piso 1: Coco');
     expect(text).toContain('A domicilio');
     expect(text).toContain('Voy a las 5');
