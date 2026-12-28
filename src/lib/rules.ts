@@ -8,6 +8,10 @@ export const tr = (text: Bi, lang: Lang) => text[lang].trim() || text[lang === '
 
 export const cents = (price: number) => Math.round(price * 100);
 export const money = (c: number) => new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' }).format(c / 100);
+export const BIG = 'cambia mucho, revisa el punto';
+/** "$1.80 → $2.00". Un salto de 4 veces o más casi siempre es un punto olvidado: se avisa antes de publicar. */
+export const priceChange = (a: number, b: number) =>
+  `${money(cents(a))} → ${money(cents(b))}${a > 0 && b > 0 && (b >= a * 4 || b <= a / 4) ? ` (${BIG})` : ''}`;
 
 /** Sin tildes ni mayúsculas, para buscar "cafe" y encontrar "Café". */
 export const plain = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
@@ -321,7 +325,7 @@ export function changes(a: Content, b: Content): string[] {
   const es = (x: Bi) => tr(x, 'es');
   const avail = (p: { available: boolean }, q: { available: boolean }) => (p.available !== q.available ? [q.available ? 'disponible otra vez' : 'agotado'] : []);
   const extra = (p: Extra, q: Extra) => [
-    ...(p.price !== q.price ? [`precio ${money(cents(p.price))} → ${money(cents(q.price))}`] : []),
+    ...(p.price !== q.price ? [`precio ${priceChange(p.price, q.price)}`] : []),
     ...avail(p, q), ...(!same(p.image, q.image) ? ['foto'] : []), ...(!same(p.name, q.name) ? ['nombre'] : []),
   ];
   const out = [
@@ -343,7 +347,7 @@ export function changes(a: Content, b: Content): string[] {
     ...listChanges(a.faq, b.faq, (f) => es(f.q), () => ['texto'], 'Pregunta'),
     ...listChanges(a.closures, b.closures, (c) => `Cerrado el ${c.date}`, () => [], 'Día cerrado'),
   ];
-  a.floors.forEach((p, i) => p !== b.floors[i] && out.push(`Helado de ${i + 1} ${i ? 'pisos' : 'piso'}: ${money(cents(p))} → ${money(cents(b.floors[i]))}`));
+  a.floors.forEach((p, i) => p !== b.floors[i] && out.push(`Helado de ${i + 1} ${i ? 'pisos' : 'piso'}: ${priceChange(p, b.floors[i])}`));
   if (!same(a.notice, b.notice)) out.push(a.notice.on !== b.notice.on ? `Aviso de arriba: ${b.notice.on ? 'encendido' : 'apagado'}` : 'Aviso de arriba: texto');
   if (!same(a.hours, b.hours)) out.push('Horario de la semana');
   if (!same(a.business, b.business)) out.push('Datos de contacto');

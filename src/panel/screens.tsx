@@ -86,7 +86,7 @@ export function Flavors({ c, set, go, opened }: Screen) {
       <ul class="list">{c.flavors.map((x, i) => (
         <li key={x.id}>
           <button type="button" class="open" onClick={() => go('sabores', x.id)}><Scoop f={x} /><span><b>{name(x)}</b><small>{x.available ? (x.kind === 'agua' ? 'De agua' : 'De crema') : 'Agotado'}</small></span></button>
-          <Switch hideLabel label={`${name(x)} disponible`} on={x.available} onChange={(available) => put({ ...x, available })} />
+          <Switch state={x.available ? 'Disponible' : 'Agotado'} label={`${name(x)} disponible`} on={x.available} onChange={(available) => put({ ...x, available })} />
           <Moves i={i} n={c.flavors.length} name={name(x)} move={(to) => set({ ...c, flavors: moved(c.flavors, i, to) })} />
         </li>
       ))}</ul>

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import factory from '../src/data/contenido.json';
-import { INK, activePromos, changes, clean, contrast, groupHours, localNow, openState, priceOf, problems, promoState, repair, servable, todayPromos, tr, wallOf } from '../src/lib/rules';
+import { priceChange, INK, activePromos, changes, clean, contrast, groupHours, localNow, openState, priceOf, problems, promoState, repair, servable, todayPromos, tr, wallOf } from '../src/lib/rules';
 
 const content = () => clean(structuredClone(factory));
 const at = (iso: string) => new Date(iso); // Portoviejo = UTC-5
@@ -146,5 +146,16 @@ describe('antes de publicar', () => {
     const o = content();
     o.flavors.reverse();
     expect(changes(a, o)).toEqual(['Sabor: nuevo orden']);
+  });
+});
+
+describe('un precio que salta mucho', () => {
+  it('avisa si parece que faltó el punto', () => {
+    expect(priceChange(12.5, 1250)).toContain('revisa el punto');
+    expect(priceChange(12.5, 1.25)).toContain('revisa el punto');
+  });
+  it('no molesta con un cambio normal ni con un producto nuevo', () => {
+    expect(priceChange(12.5, 14)).toBe('$12.50 → $14.00');
+    expect(priceChange(0, 14)).toBe('$0.00 → $14.00');
   });
 });
