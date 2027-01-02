@@ -7,6 +7,11 @@ const now = new Date('2026-12-22T15:00:00Z');
 const base = () => clean(structuredClone(factory));
 
 describe('lo que se dibuja en la web', () => {
+  it('la portada dice el precio que está en el panel', () => {
+    const c = base();
+    c.floors[0] = 2.1;
+    expect(regions.lead({ content: c, lang: 'es', now } as Parameters<typeof regions.lead>[0])).toContain('Desde $2.10.');
+  });
   it('ningún texto del panel puede meter HTML', () => {
     const c = base();
     const evil = '"><img src=x onerror=alert(1)><script>x</script>';

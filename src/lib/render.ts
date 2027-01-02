@@ -4,7 +4,7 @@
 import { ui } from '../i18n/ui';
 import { flavorNames, title, toppingNames } from './cart';
 import {
-  MAX_FLOORS, MAX_TOPPINGS, activePromos, baseOf, dayNames, flavorOf, groupHours, localNow, money, openState, priceOf, repair, servable, toppingOf, tr, wallOf,
+  MAX_FLOORS, MAX_TOPPINGS, activePromos, baseOf, cents, dayNames, flavorOf, groupHours, localNow, money, openState, priceOf, repair, servable, toppingOf, tr, wallOf,
 } from './rules';
 import type { Cone, Content, Extra, Flavor, Img, Lang, Promo } from './types';
 
@@ -89,7 +89,8 @@ export const regions = {
   },
 
   h1: ({ content, lang }: Ctx) => esc(tr(content.hero.title, lang)),
-  lead: ({ content, lang }: Ctx) => esc(tr(content.hero.lead, lang)),
+  // El precio sale del panel: así la portada nunca contradice a la tienda.
+  lead: ({ content, lang }: Ctx) => `${esc(tr(content.hero.lead, lang))}${content.floors[0] ? ` ${ui[lang].fromPrice} ${money(cents(content.floors[0]))}.` : ''}`,
 
   /** La fachada: un piso por sabor, pintado de su color. */
   bands: (ctx: Ctx) => {
