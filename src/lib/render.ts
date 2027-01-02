@@ -175,7 +175,7 @@ export const regions = {
     activePromos(content, now).map((p) => {
       const t = ui[lang];
       const x = content.combos.find((c) => p.floors.includes(c.flavors.length) && servable(c, content));
-      const year = p.end.slice(0, 4) === localNow(now, content.business.timezone).date.slice(0, 4) ? '' : `${lang === 'es' ? ' de' : ','} ${p.end.slice(0, 4)}`;
+      const year = `${lang === 'es' ? ' de' : ','} ${p.end.slice(0, 4)}`;
       return `<article class="promo"><div class="promo__in wrap">
         <p class="promo__off">−${p.percent} %</p>
         <div class="promo__text"><h2>${esc(tr(p.name, lang))}</h2><p>${esc(tr(p.text, lang))} ${when(p, lang)}. ${t.promoUntil} ${longDate(p.end, lang)}${year}.</p>
