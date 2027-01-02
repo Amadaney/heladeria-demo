@@ -72,7 +72,7 @@ button { cursor: pointer; }
 .notice { padding-block: 10px; background: #f6b422; font-weight: 700; text-align: center; }
 .top { position: sticky; top: 0; z-index: 20; background: var(--cielo); }
 .top__bar { display: flex; align-items: center; gap: clamp(8px, 2vw, 30px); min-height: 64px; }
-.brand { margin-right: auto; padding-block: 10px; font: 400 1.7rem/1 var(--display); text-decoration: none; }
+.brand { display: inline-flex; align-items: center; min-height: 44px; margin-right: auto; padding-block: 10px; font: 400 1.7rem/1 var(--display); text-decoration: none; }
 .brand:hover { color: var(--guinda); }
 .top nav { display: flex; gap: clamp(14px, 2vw, 30px); }
 .top nav a, .lang { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-decoration: none; background: linear-gradient(currentColor, currentColor) 0 calc(100% - 9px) / 0 2px no-repeat; transition: background-size 0.25s var(--sube); }
